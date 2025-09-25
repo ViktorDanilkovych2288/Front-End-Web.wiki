@@ -1,0 +1,3 @@
+# Media Queries and Flexbox
+Reading the articles about Media Queries and Flexbox, I learned a lot of useful tips, such as the width of all necessary devices for responsive design. <br>
+I also learned about about Flexbox which is basically the orientation of my blocks. First, I have to set the display to flex, and after I can set the properties, such as flex-direction: row/column; justify-content: space-between/space-around/center; etc.
